@@ -31,6 +31,8 @@ browser-mode constraints). Upstream's own docs are in `docs/`.
 - The `if: github.repository == 'androoAGI/starnet'` guard on the `sync` job in
   `.github/workflows/sync-source-release.yml` (upstream-only release mirror; without it the fork
   fails every 15 minutes).
+- The same guard, for scheduled runs only, on the `plan` and `voice` jobs in
+  `.github/workflows/floor-canaries.yml` (manual and release-train runs still work).
 - Figma: `sidecar/mcp/transport.figma.js`, `frontend/app/windows/figma.js` (+ its script tag after
   `windows/trophies.js`), the `figma` row in `sidecar/mcp/catalog.js`, and `starnet-berries`-marked lines in
   `sidecar/index.js` (Figma env client, refreshEndpoint, /api/figma/embed, CSP

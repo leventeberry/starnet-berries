@@ -18,7 +18,7 @@
   "expectedClaimCount": 37,
   "releaseSurface": {
     "algorithm": "sha256",
-    "sourceCommit": "70d5ed95cd166fff03319a23e7b9af681be46ede",
+    "sourceCommit": "ac1897f7d30f854f660111633e38716c430302b4",
     "pathSetSha256": "9d8bf8dfddb4c0e306c82bed638b70d1c069d25b91df106e442c6a585bfb97d0",
     "files": [
       {
